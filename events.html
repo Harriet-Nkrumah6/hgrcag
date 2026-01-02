@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events - Assemblies of God - Holy Ghost Revival Center</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Specific CSS for Events Page */
+        .event-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+        .event-card {
+            background: var(--white);
+            border: 1px solid #ddd;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+            transition: box-shadow 0.3s;
+        }
+        .event-card:hover {
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        .event-card h3 {
+            color: var(--primary-color);
+            margin-bottom: 10px;
+            border-bottom: 2px solid var(--light-bg);
+            padding-bottom: 5px;
+        }
+        .event-card p strong {
+            display: inline-block;
+            width: 80px;
+            color: var(--secondary-color);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo-container">
+                <a href="index.html">
+                    <img src="logo.png" alt="Assemblies of God - Holy Ghost Revival Center Logo" class="church-logo">
+                </a> 
+            </div> 
+            <h1>Assemblies of God - Holy Ghost Revival Center</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="pastors.html">Pastors</a></li>
+                    <li><a href="ministries.html">Ministries</a></li>
+                    <li><a href="events.html" class="active">Events</a></li>
+                    <li><a href="sermons.html">Sermons</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page-content container">
+        <h2>Upcoming Church Events</h2>
+        <p>Stay connected! Here is a list of our upcoming services, fellowship times, and special outreach programs.</p>
+
+        <div class="event-list">
+
+            <div class="event-card">
+                <h3>Women's Ministry Prayer Breakfast</h3>
+                <p><strong>Date:</strong> Saturday, December 14th</p>
+                <p><strong>Time:</strong> 9:00 AM - 11:00 AM</p>
+                <p><strong>Location:</strong> Fellowship Hall</p>
+                <p>Join the women of the church for a time of worship, testimonies, and intercessory prayer. All ladies are welcome!</p>
+            </div>
+
+            <div class="event-card">
+                <h3>Youth Revival Night</h3>
+                <p><strong>Date:</strong> Friday, December 20th</p>
+                <p><strong>Time:</strong> 7:30 PM</p>
+                <p><strong>Location:</strong> Main Sanctuary</p>
+                <p>A special night of worship and a powerful message geared toward high school and college students. Bring a friend!</p>
+            </div>
+
+            <div class="event-card">
+                <h3>Christmas Eve Service</h3>
+                <p><strong>Date:</strong> Tuesday, December 24th</p>
+                <p><strong>Time:</strong> 6:00 PM - 7:00 PM</p>
+                <p><strong>Location:</strong> Main Sanctuary</p>
+                <p>Celebrate the birth of Christ with carols, a candlelight ceremony, and a short message on the true meaning of Christmas.</p>
+            </div>
+
+        </div>
+
+        <h3>Regular Weekly Services</h3>
+        <p>Don't forget to join us for our regular services:</p>
+        <ul>
+            <li>**Sunday Worship Service:** 10:00 AM</li>
+            <li>**Wednesday Bible Study:** 7:00 PM</li>
+        </ul>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Assemblies of God - Holy Ghost Revival Center. All rights reserved.</p>
+            <p>South Odorkor, Accra, Ghana| 030 230 1306 </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

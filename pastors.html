@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pastors & Leadership - Assemblies of God - Holy Ghost Revival Center</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* =========================
+           PAGE LAYOUT
+        ========================= */
+
+        .page-content {
+            padding: 40px 0;
+        }
+
+        /* =========================
+           PASTOR PROFILES
+        ========================= */
+
+        .pastor-profile {
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+            margin-bottom: 25px;
+            padding: 20px;
+            border: 2px solid var(--light-bg);
+            border-radius: 8px;
+            background: #fff;
+        }
+
+        .pastor-photo {
+            width: 150px; height: 200px; border-radius: 50%; object-fit: cover; margin: 0px; border: 4px solid var(--secondary-color);
+        }
+
+        .pastor-info {
+            flex: 1;
+        }
+
+        .pastor-info h3 {
+            color: var(--primary-color);
+            margin-bottom: 5px;
+        }
+
+        .pastor-info .role {
+            font-style: italic;
+            color: #666;
+            margin-bottom: 15px;
+        }
+
+        /* =========================
+           TABLET RESPONSIVE
+        ========================= */
+
+        @media (max-width: 768px) {
+
+            .pastor-profile {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+
+            .pastor-info {
+                width: 100%;
+            }
+
+            .pastor-info p {
+                text-align: left;
+            }
+        }
+
+        /* =========================
+           MOBILE RESPONSIVE
+        ========================= */
+
+        @media (max-width: 480px) {
+
+            .pastor-photo {
+                
+                width: 150px; height: 200px; border-radius: 50%; object-fit: cover; margin: 0px; border: 4px solid var(--secondary-color);
+            }
+
+            .pastor-info h3 {
+                font-size: 1.2rem;
+            }
+
+            .pastor-info p {
+                font-size: 0.95rem;
+                line-height: 1.5;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+        <div class="container header-flex">
+
+            <div class="logo-container">
+                <a href="index.html">
+                    <img src="logo.png"
+                         alt="Assemblies of God - Holy Ghost Revival Center Logo"
+                         class="church-logo">
+                </a>
+            </div>
+
+            <h1>Assemblies of God - Holy Ghost Revival Center</h1>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="pastors.html" class="active">Pastors</a></li>
+                    <li><a href="ministries.html">Ministries</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="sermons.html">Sermons</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main class="page-content container">
+
+        <h2>Our Leadership Team</h2>
+        <p>
+            Meet the dedicated individuals God has called to lead and shepherd
+            the flock at Holy Ghost Revival Center.
+        </p>
+
+        <!-- Pastor 1 -->
+        <div class="pastor-profile">
+            <img src="Rev.FrankAsareBoadu.jpeg" alt="Rev. Frank Asare Boadu" class="pastor-photo">
+            <div class="pastor-info">
+                <h3>Rev. Frank Asare Boadu</h3>
+                <p class="role">Senior Pastor</p>
+                <p>
+                    Rev. Frank Asare Boadu has served in ministry for over 20 years
+                    and has been the lead shepherd of Holy Ghost Revival Center
+                    since its founding in 2010. His passion is teaching the
+                    uncompromising Word of God and leading people into a deeper
+                    relationship with the Holy Spirit.
+                </p>
+            </div>
+        </div>
+
+        <!-- Pastor 2 -->
+        <div class="pastor-profile">
+            <img src="Rev.Prof.Essuman.jpeg" alt="Rev. Prof. Essuman" class="pastor-photo">
+            <div class="pastor-info">
+                <h3>Rev. Prof. Essuman</h3>
+                <p class="role">Associate Pastor</p>
+                <p>
+                    Rev. Prof. Essuman oversees our Pastoral Care and
+                    Discipleship ministries. His heart for people ensures that
+                    every member feels seen, supported, and connected within
+                    our growing church family.
+                </p>
+            </div>
+        </div>
+
+        <!-- Pastor 3 -->
+        <div class="pastor-profile">
+            <img src="PastorIbrahim.jpg" alt="" class="pastor-photo">
+            <div class="pastor-info">
+                <h3>Pastor Ibrahim</h3>
+                <p class="role">Associate Pastor</p>
+                <p>
+                    Pastor Ibrahim is instrumental in helping us fulfill our
+                    mission efficiently and passionately. His focus ensures
+                    that our vision translates into meaningful action within
+                    the community.
+                </p>
+            </div>
+        </div>
+
+        <!-- Pastor 4 -->
+        <div class="pastor-profile">
+            <img src="PastorIsaac.jpg" alt="" class="pastor-photo">
+            <div class="pastor-info">
+                <h3>Pastor Isaac</h3>
+                <p class="role">Associate Pastor</p>
+                <p>
+                    Pastor Isaac brings exceptional insight and energy to our
+                    Teaching Ministry. He is dedicated to helping all of us
+                    move from simply hearing the Word to actively living it
+                    out, fostering deep spiritual growth among all ages.
+                </p>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Assemblies of God - Holy Ghost Revival Center. All rights reserved.</p>
+            <p>South Odorkor, Accra, Ghana | 030 230 1306</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

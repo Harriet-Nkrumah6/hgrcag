@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Assemblies of God - Holy Ghost Revival Center</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* =========================
+           CONTACT PAGE LAYOUT
+        ========================= */
+
+        .page-content {
+            padding: 40px 0;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-top: 30px;
+        }
+
+        /* =========================
+           CONTACT INFO
+        ========================= */
+
+        .contact-info h3 {
+            color: var(--primary-color);
+            margin-top: 25px;
+            margin-bottom: 10px;
+        }
+
+        .contact-info ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .contact-info ul li {
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+
+        /* =========================
+           MAP
+        ========================= */
+
+        .map-container {
+            margin-top: 15px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            overflow: hidden;
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 300px;
+            border: 0;
+        }
+
+        /* =========================
+           CONTACT FORM
+        ========================= */
+
+        .contact-form h3 {
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+
+        .contact-form label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 12px;
+            margin-top: 6px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 1rem;
+        }
+
+        .contact-form textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .contact-form button {
+            background: var(--primary-color);
+            color: var(--white);
+            padding: 14px 22px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 20px;
+            font-size: 1rem;
+            transition: background 0.3s ease;
+        }
+
+        .contact-form button:hover {
+            background: #003366;
+        }
+
+        /* =========================
+           RESPONSIVE
+        ========================= */
+
+        @media (max-width: 900px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .contact-form button {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+        <div class="container header-flex">
+
+            <div class="logo-container">
+                <a href="index.html">
+                    <img src="logo.png"
+                         alt="Assemblies of God - Holy Ghost Revival Center Logo"
+                         class="church-logo">
+                </a>
+            </div>
+
+            <h1>Assemblies of God - Holy Ghost Revival Center</h1>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="pastors.html">Pastors</a></li>
+                    <li><a href="ministries.html">Ministries</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="sermons.html">Sermons</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- ================= MAIN ================= -->
+
+    <main class="page-content container">
+
+        <h2>Get In Touch</h2>
+        <p>
+            We'd love to hear from you. Please use the form below or reach out to us
+            using the contact details provided.
+        </p>
+
+        <div class="contact-grid">
+
+            <!-- CONTACT INFO -->
+            <div class="contact-info">
+
+                <h3>Church Information</h3>
+                <ul>
+                    <li><strong>Address:</strong> South Odorkor, Accra, Ghana</li>
+                    <li><strong>Phone:</strong> 030 230 1306</li>
+                    <li><strong>Email:</strong> info@hgrc.org</li>
+                    <li><strong>Office Hours:</strong> Mon – Fri, 8:00 AM – 5:00 PM</li>
+                </ul>
+
+                <h3>Weekly Service Times</h3>
+                <ul>
+                    <li>Sunday Worship Service: 8:00 AM – 12:00 PM</li>
+                    <li>Wednesday Mid-Week Bible Study: 7:00 PM – 8:30 PM</li>
+                    <li>Friday Night Prayer: 7:30 PM – 8:30 PM</li>
+                </ul>
+
+                <h3>Find Us</h3>
+                <div class="map-container">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3970.942057085826!2d-0.26890672501470736!3d5.575585194405007!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xfdf9833cf0909ef%3A0x19007761e94ef847!2sHoly%20Ghost%20Revival%20Centre-Assemblies%20of%20God%20Church!5e0!3m2!1sen!2sgh!4v1767350114379!5m2!1sen!2sgh"
+                        allowfullscreen
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+
+            </div>
+
+            <!-- CONTACT FORM -->
+            <div class="contact-form">
+
+                <h3>Send Us a Message</h3>
+
+                <form action="#" method="POST">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for="email">Your Email</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject" required>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" required></textarea>
+
+                    <button type="submit">Send Message</button>
+                </form>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Assemblies of God - Holy Ghost Revival Center. All rights reserved.</p>
+            <p>South Odorkor, Accra, Ghana | 030 230 1306</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
